@@ -408,3 +408,9 @@ body{background:#111;display:grid;place-items:center}
 .item strong { display: block; font-size: 14px; font-weight: 600; }
 .item small { display: block; margin-top: 4px; font-size: 12px; }
 .help { color: #111; -webkit-text-fill-color: #111; background: #f2f2f2; border: 1px solid #666; opacity: 1; }
+
+
+/* Navegação entre as versões */
+.compat-link{display:inline-block;flex:none;padding:5px 8px;border:1px solid #777;background:#eee;color:#111;text-decoration:none;font:12px Tahoma,Arial,sans-serif;white-space:nowrap}
+.compat-link:active{background:#ddd}
+@media(max-width:560px){.topline{gap:5px}.compat-link{font-size:10px;padding:5px 4px}}
